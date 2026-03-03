@@ -1,4 +1,4 @@
-# Utilidades-Python-Ciberseguridad
+﻿# Python-Scripts-SecOps
 
 Una colección de scripts profesionales en Python desarrollados para automatización, gestión de datos y auditoría de ciberseguridad.
 
@@ -13,3 +13,4 @@ Una colección de scripts profesionales en Python desarrollados para automatizac
 - **Aislamiento de Entorno**: Uso de `.env` para la gestión de configuración (se incluye ejemplo).
 - **Modularidad**: Servicios desacoplados para una fácil integración en proyectos más grandes.
 - **Gestión de Errores**: Bloques try-except exhaustivos para fiabilidad en producción.
+
