@@ -1,4 +1,4 @@
-import tkinter as tk
+﻿import tkinter as tk
 from tkinter import ttk
 from correo import Correo
 from grafico import Graficos
@@ -18,7 +18,7 @@ class App:
 
     def enviar_correo(self):
         correo = Correo("rosa.cosas.insti@gmail.com", "riln rlox qejr usga")
-        correo.enviar("mascuenta69@gmail.com", "Asunto de prueba", "Contenido del correo de prueba.")
+        correo.enviar("mascuenta69@gmail.com", "Asunto de validation", "Contenido del correo de validation.")
 
     def generar_grafico(self):
         db = Database("mi_base_de_datos.db")  # Aquí debes poner la ruta de tu base de datos
@@ -33,3 +33,4 @@ class App:
 root = tk.Tk()
 app = App(root)
 root.mainloop()
+
